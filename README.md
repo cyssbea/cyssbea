@@ -56,8 +56,6 @@ Meu objetivo profissional é continuar evoluindo principalmente em **Infraestrut
 * NTP
 * OSPF
 * BGP
-* ICMPv6
-* NDP
 * Firewall / iptables
 * GNS3
 * Roteamento
@@ -81,7 +79,6 @@ Meu objetivo profissional é continuar evoluindo principalmente em **Infraestrut
 * Forense Computacional
 * Threat Intelligence
 * OSINT
-* IOC
 * SIEM
 * IDS
 * Análise de logs
