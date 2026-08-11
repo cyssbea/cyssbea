@@ -1,6 +1,6 @@
 # 👋 Olá, eu sou Cyntia Beatriz!
 
-🎓 Estudante de **Redes de Computadores no IFRN – Campus Natal Central**
+🎓 Graduada em **Redes de Computadores no IFRN – Campus Natal Central**
 💻 Profissional de TI com experiência em **Suporte Técnico**
 🔐 Interesse em **Cybersecurity, Infraestrutura, Redes e DevOps**
 
