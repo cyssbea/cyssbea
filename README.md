@@ -79,14 +79,10 @@ Meu objetivo profissional é continuar evoluindo principalmente em **Infraestrut
 * Forense Computacional
 * Threat Intelligence
 * OSINT
-* SIEM
 * IDS
 * Análise de logs
 * Phishing
-* Malware
-* CVEs
 * Firewall
-* Threat Hunting
 
 ### 🛠️ Suporte Técnico
 
